@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">وانت‌بار</string>
+    <string name="tab_today">امروز</string>
+    <string name="tab_orders">سفارش‌ها</string>
+    <string name="tab_debts">طلب‌ها</string>
+    <string name="tab_reports">گزارش‌ها</string>
+    <string name="tab_more">بیشتر</string>
+    <string name="new_order">ثبت سفارش جدید</string>
+    <string name="exit_confirm_message">برای خروج دوباره بزن</string>
+    <string name="offline_badge">آفلاین</string>
+    <string name="currency_toman">تومان</string>
+    <string name="notification_channel_pickup">یادآور بارگیری سفارش‌ها</string>
+    <string name="notification_channel_pickup_desc">هشدار زمان حرکت و بارگیری سفارش‌های ثبت‌شده</string>
+</resources>

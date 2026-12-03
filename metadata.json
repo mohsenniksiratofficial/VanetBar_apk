@@ -1,0 +1,6 @@
+{
+  "name": "وانت‌بار",
+  "description": "اپلیکیشن آفلاین مدیریت سفارش‌ها، کرایه، طلب مشتریان، هزینه‌ها و گزارش مالی ویژه رانندگان وانت‌بار",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

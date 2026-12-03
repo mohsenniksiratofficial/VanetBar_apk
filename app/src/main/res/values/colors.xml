@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="vantbar_splash_bg">#17211D</color>
+    <color name="vantbar_accent">#D9550A</color>
+    <color name="vantbar_teal">#0E6B5C</color>
+</resources>
